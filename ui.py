@@ -18,7 +18,7 @@ MASTER_USER_ID = 1241657820
 
 # ===== BROWSER SELECTION =====
 BROWSER_TYPE = "chromium" #chromium, firefox, webkit
-HEADLESS_MODE = False
+HEADLESS_MODE = True
 SLOW_MO_MS = 0
 
 # ===== LOGGING - REDUCED =====
